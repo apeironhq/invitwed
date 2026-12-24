@@ -1,0 +1,21 @@
+{
+  "id": "video-kenalan",
+  "judul": "Kenalan dengan Invitwed",
+  "jenis": "jualan",
+  "acara": "semua",
+  "status": "menunggu",
+  "tayang": "",
+  "platform": [
+    "instagram",
+    "threads",
+    "tiktok",
+    "facebook"
+  ],
+  "media": [
+    "video.mp4"
+  ],
+  "syarat_belum_beres": [
+    "link contoh dan tombol WhatsApp di website berfungsi",
+    "musik disetujui pemilik"
+  ]
+}

@@ -1,0 +1,3 @@
+Musik: buatan sendiri dengan buat-musik-lagu.py (100 bpm, 14,4 detik). Dibuat dari nol oleh program, tanpa rekaman atau sampel orang lain.
+Melodinya tidak meniru lagu yang disebut di layar. "Akad", "Sepanjang Hidup", dan "A Thousand Years" hanya disebut judulnya, rekamannya tidak dipakai.
+Satu video.mp4 dipakai untuk semua platform (aturan-tim.md). video-tiktok.mp4 di folder ini versi lama, jangan diunggah.

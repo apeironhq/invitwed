@@ -1,0 +1,14 @@
+@font-face{font-family:Ubuntu;font-weight:400;src:url(../aset/ubuntu-400.woff2)}
+@font-face{font-family:Ubuntu;font-weight:500;src:url(../aset/ubuntu-500.woff2)}
+@font-face{font-family:Ubuntu;font-weight:700;src:url(../aset/ubuntu-700.woff2)}
+:root{--burgundy:#4B132B;--plum:var(--burgundy);--coral:#F16464;--rose:#D64457;--gelap:#17121A;--latar:#FAF8F7}
+*{box-sizing:border-box;margin:0}
+body{font-family:Ubuntu,sans-serif;color:var(--gelap)}
+.slide{position:relative;overflow:hidden;width:1080px;height:1350px;background:var(--latar);padding:96px}
+.video .slide{height:1920px}
+h1,h2{font-weight:700;letter-spacing:-.025em;line-height:1.06;text-wrap:balance}
+h1{font-size:112px}h2{font-size:92px}
+p{font-size:44px;line-height:1.4}
+.plum{background:var(--plum);color:#fff}.burgundy{background:var(--burgundy);color:#fff}.coral{background:var(--coral)}
+.aksen{color:var(--rose)}
+.abs{position:absolute}

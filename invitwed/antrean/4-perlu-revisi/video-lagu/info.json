@@ -1,0 +1,26 @@
+{
+  "id": "video-lagu",
+  "judul": "Lagu apa yang mau menyambut tamu di undanganmu?",
+  "jenis": "ide",
+  "acara": "nikah",
+  "status": "menunggu",
+  "tayang": "",
+  "platform": [
+    "instagram",
+    "threads",
+    "tiktok",
+    "facebook"
+  ],
+  "media": [
+    "video.mp4"
+  ],
+  "syarat_belum_beres": [
+    "nomor WhatsApp admin tersedia dan tombol WhatsApp di website berfungsi",
+    "pemilik memastikan ketiga lagu boleh dan bisa dipasang di undangan klien; kalau tidak, hapus judulnya dan pakai suasana saja",
+    "pemilik memastikan Kirana & Arya di gambar adalah nama contoh, bukan klien",
+    "pemilik memastikan gaya sinematik bisa dipesan setelah katalog diganti",
+    "ejaan judul dan penyanyi dicek di aplikasi musik",
+    "musik disetujui pemilik",
+    "fitur musik dan revisi lagu gratis dicek lagi di website pada hari terbit"
+  ]
+}

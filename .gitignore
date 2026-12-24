@@ -1,0 +1,19 @@
+node_modules/
+__pycache__/
+.hyperframes/
+.env*
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+*.zip
+# diunduh atau dibuat ulang di tiap komputer
+invitwed/alat/telinga/
+invitwed/alat/suara-sementara/
+invitwed/konten/*/laut/
+invitwed/konten/*/f/
+invitwed/konten/**/video-tanpa-sfx*.mp4
+invitwed/konten/**/versi-lama/
+invitwed/uji/
+# akses akun tidak boleh disimpan di sini
+.claude/settings.local.json

@@ -1,0 +1,21 @@
+{
+  "id": "gambar-ulang-tahun",
+  "judul": "Undangan ulang tahun",
+  "jenis": "jualan",
+  "acara": "ulang-tahun",
+  "status": "menunggu",
+  "tayang": "",
+  "platform": [
+    "instagram",
+    "facebook",
+    "threads",
+    "tiktok"
+  ],
+  "media": [
+    "1.jpg"
+  ],
+  "syarat_belum_beres": [
+    "link contoh dan tombol WhatsApp di website berfungsi",
+    "pemilik memastikan undangan ulang tahun bisa dipesan"
+  ]
+}

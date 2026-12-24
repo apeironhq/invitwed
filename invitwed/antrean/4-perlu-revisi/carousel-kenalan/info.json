@@ -1,0 +1,25 @@
+{
+  "id": "carousel-kenalan",
+  "judul": "Kenalan dengan Invitwed",
+  "jenis": "jualan",
+  "acara": "semua",
+  "status": "menunggu",
+  "tayang": "",
+  "platform": [
+    "instagram",
+    "threads",
+    "tiktok",
+    "facebook"
+  ],
+  "media": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg",
+    "6.jpg"
+  ],
+  "syarat_belum_beres": [
+    "link contoh dan tombol WhatsApp di website berfungsi"
+  ]
+}

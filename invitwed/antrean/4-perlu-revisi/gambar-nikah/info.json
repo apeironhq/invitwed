@@ -1,0 +1,20 @@
+{
+  "id": "gambar-nikah",
+  "judul": "Undangan nikah",
+  "jenis": "jualan",
+  "acara": "nikah",
+  "status": "menunggu",
+  "tayang": "",
+  "platform": [
+    "instagram",
+    "facebook",
+    "threads",
+    "tiktok"
+  ],
+  "media": [
+    "1.jpg"
+  ],
+  "syarat_belum_beres": [
+    "link contoh dan tombol WhatsApp di website berfungsi"
+  ]
+}

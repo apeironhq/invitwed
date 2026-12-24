@@ -1,0 +1,21 @@
+{
+  "id": "gambar-aqiqah",
+  "judul": "Undangan aqiqah",
+  "jenis": "jualan",
+  "acara": "aqiqah",
+  "status": "menunggu",
+  "tayang": "",
+  "platform": [
+    "instagram",
+    "facebook",
+    "threads",
+    "tiktok"
+  ],
+  "media": [
+    "1.jpg"
+  ],
+  "syarat_belum_beres": [
+    "link contoh dan tombol WhatsApp di website berfungsi",
+    "pemilik memastikan undangan aqiqah bisa dipesan"
+  ]
+}

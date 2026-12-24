@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard tim Invitwed</title>
+<meta name="claude:search" content="Dashboard kerja tim pemasaran Invitwed, jasa undangan digital. Menampilkan empat peran (R&D, Produk, Konten, Promosi), alur kerjanya, jadwal konten 30 hari yang bisa dipilih per hari, target bulan pertama, dan hal yang masih perlu disiapkan. Papan kerja berwarna plum dan koral.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0a13);--ink:light-dark(#17121a,#fbeff2);--soft:light-dark(#6a5f6b,#c9b3bd);--pink:light-dark(#fcedef,#34131f);--line:light-dark(#ead9de,#522838);--plum:#4b132b;--coral:#f16464;--rose:light-dark(#c93850,#ff9ea7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Ubuntu,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(16px,calc((100vw - 1240px)/2),4vw)}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.12;letter-spacing:-.015em;margin-bottom:8px}
+h3{font-size:18px}
+.sub{color:var(--soft);max-width:64ch;margin-bottom:24px}
+header{background:#faf8f7;padding:14px max(16px,calc((100vw - 1240px)/2),4vw);display:flex;justify-content:space-between;align-items:center;gap:16px;color:#17121a;font-size:14px}
+header img{height:26px;display:block}
+#tim{background:var(--plum);color:#fff}
+#tim .lead{max-width:60ch;margin:12px 0 30px;color:#f3dbe2}
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.role{background:#fff;color:#17121a;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.role svg{display:block;width:100%;height:150px}
+.role div{padding:14px 16px 18px}
+.role p{font-size:15px;color:#51454f;margin-top:4px}
+.role b{display:block;font-size:14px;margin-top:12px;color:#a82840}
+.loop{margin-top:12px;background:var(--coral);color:#17121a;border-radius:16px;padding:14px 18px;font-weight:500}
+.boss{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;color:#f3dbe2}.boss b{color:#fff}
+#jadwal .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-bottom:14px}
+.wt{font-weight:500;font-size:15px;margin-bottom:6px}
+button{font:inherit;color:#17121a;border:0;border-radius:10px;min-height:62px;padding:7px 4px;cursor:pointer;line-height:1.2}
+button b{display:block;font-size:19px}button span{font-size:13px}
+.Jualan{background:#ffb9bd}.Ide{background:#cfe0d2}.Edukasi{background:#e5c7d6}.Obrolan{background:#f6e3c5}
+button[aria-pressed=true]{background:#17121a;color:#fff;box-shadow:0 0 0 3px var(--rose)}
+button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+#detail{background:var(--pink);border-radius:16px;padding:22px}
+#detail h3{font-size:23px;line-height:1.2;margin:2px 0 14px}
+#detail dt{font-weight:700;color:var(--rose);margin-top:12px}
+.pinkb{background:var(--pink)}
+.t{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr);gap:8px 28px;padding:18px 0;border-top:1px solid var(--line);align-items:center}
+.t .n{font-size:18px;font-weight:500}
+.bar{height:16px;border-radius:8px;background:var(--line);position:relative;margin-bottom:6px}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:8px;background:var(--coral)}
+.t small{font-size:14px;color:var(--soft);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.t small b{color:var(--ink)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+ul{list-style:none}li{padding:11px 0;border-top:1px solid var(--line)}li b{font-weight:700}
+.done{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:16px}
+.done img,.done video{width:100%;aspect-ratio:4/5;object-fit:contain;border-radius:14px;display:block;background:#faf8f7}
+figure{margin:0}figcaption{font-size:14px;margin-top:8px;color:var(--soft)}
+.st{float:right;font-weight:500;font-size:14px;color:var(--rose);margin-left:12px}
+@media(max-width:860px){.team{grid-template-columns:1fr 1fr}#jadwal .wrap,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.role svg{height:110px}.role div{padding:12px}.boss,.t{grid-template-columns:minmax(0,1fr)}.week{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style></head><body>
+<header><img src="logo.webp" alt="Invitwed"><span>Tahap persiapan · 23 Des 2026</span></header>
+<section class="band" id="tim"><h1>Empat peran, satu alur kerja untuk Invitwed</h1>
+<p class="lead">Setiap konten lewat dari kiri ke kanan. Tim ini berupa agent AI yang sudah dibuat, tetapi belum mulai bekerja karena akun media sosialnya masih disiapkan.</p>
+<div class="team" id="team"></div>
+<p class="loop">Setiap minggu, hasilnya kembali ke R&amp;D. Yang menghasilkan chat dan pesanan diperbanyak.</p>
+<div class="boss"><p><b>Kerja Harian, koordinator.</b> Membagi tugas, mencatat hasil, dan menentukan tugas besok.</p><p><b>Kamu, pemilik.</b> Menyetujui konten seminggu sekali, menjadwalkan TikTok, dan membalas calon klien.</p></div></section>
+
+<section class="band" id="jadwal"><h2>Jadwal 30 hari</h2><p class="sub">Satu konten utama per hari: 16 video, 9 carousel, dan 5 gambar, digilir 2 video ide, 2 video jualan, 2 edukasi, dan 1 obrolan tiap minggu. Konten disiapkan untuk satu minggu, disetujui sekaligus, lalu tayang satu per hari. Pilih satu hari untuk melihat tugas tiap peran. Hari 1 dimulai setelah akun dan alat upload siap.</p>
+<div class="wrap"><div id="weeks"></div><div id="detail" aria-live="polite"></div></div></section>
+
+<section class="band pinkb" id="target"><h2>Target bulan pertama</h2><p class="sub">Semua mulai dari nol. Selain jumlah konten, angkanya masih perkiraan dan dihitung ulang di hari 14 dan 30 dengan data asli.</p><div id="targets"></div></section>
+
+<section class="band"><div class="cols"><div><h2>Yang sudah dipahami</h2><ul>
+<li><b>Layanan:</b> undangan digital pernikahan, khitanan, aqiqah, ulang tahun, dan syukuran, dibuatkan admin lewat WhatsApp</li>
+<li><b>Tema dan harga:</b> katalog sedang diganti, jadi belum disebut di konten</li>
+<li><b>Identitas:</b> burgundy sebagai warna utama, undangan di layar HP sebagai gambar utama, video memakai musik saja</li>
+<li><b>Alasan memilih Invitwed:</b> bayar setelah jadi, revisi sepuasnya, selesai maksimal 2×24 jam</li>
+<li><b>Gaya bahasa:</b> Threads mengobrol, TikTok spontan, Instagram rapi, Facebook ramah untuk orang tua</li></ul></div>
+<div><h2>Yang masih perlu dipelajari</h2><ul>
+<li>Tema, harga, dan promo di katalog baru</li><li>Apakah nama pasangan di contoh tema fiktif atau klien asli</li>
+<li>Harga dan keunggulan kompetitor, dari website mereka langsung</li><li>Gaya posting Threads Indonesia yang ramai, dari contoh asli</li>
+<li>Berapa pengunjung website sekarang dan datang dari mana</li></ul></div></div></section>
+
+<section class="band pinkb"><div class="cols"><div><h2>Konten yang sudah jadi</h2><p>Menunggu persetujuanmu dan website yang siap.</p><div class="done">
+<figure><img src="carousel.jpg" alt="Slide pertama carousel: Undangan nikah, cukup satu tautan"><figcaption>Carousel 6 slide: kenalan dengan Invitwed</figcaption></figure>
+<figure><video src="video.mp4" poster="poster.jpg" controls playsinline preload="none"></video><figcaption>Video 14 detik dengan musik</figcaption></figure></div></div>
+<div><h2>Sebelum hari 1</h2><ul id="siap"></ul></div></div></section>
+<script>{
+const $=i=>document.getElementById(i);
+const org=(bg,baju,rambut,alat)=>`<svg viewBox="0 0 280 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="${bg}" d="M-200-100h700v400h-700z"/><path fill="${baju}" d="M62 150c0-34 18-50 48-50s48 16 48 50z"/><path fill="#c98a66" d="M98 82h24v24q-12 10-24 0z"/><circle cx="110" cy="66" r="27" fill="#e0a57f"/>${rambut}<circle cx="101" cy="68" r="2.6" fill="#17121a"/><circle cx="120" cy="68" r="2.6" fill="#17121a"/><path d="M104 78q7 6 13 0" stroke="#17121a" stroke-width="2.4" fill="none" stroke-linecap="round"/>${alat}<path fill="#2b0c1c" d="M-200 138h700v20h-700z"/></svg>`;
+const pendek='<path fill="#2b1a22" d="M82 64c-2-38 56-40 56 0-8-4-12-10-14-16-10 8-28 8-42 16z"/>',jilbab=c=>`<path fill="${c}" fill-rule="evenodd" d="M110 32c-28 0-36 22-34 46 2 20-8 28-6 38h80c2-10-8-18-6-38 2-24-6-46-34-46zm0 14c15 0 21 10 21 23s-8 24-21 24-21-11-21-24 6-23 21-23z"/>`;
+const team=[
+['R&D','Mencari orang yang butuh undangan dan alasan mereka memesan.','Menyerahkan ide',org('#ffd3d5','#4b132b',pendek,'<circle cx="196" cy="84" r="25" fill="#fff" stroke="#4b132b" stroke-width="8"/><path d="M214 103l20 24" stroke="#4b132b" stroke-width="11" stroke-linecap="round"/><path d="M184 92v-8m12 8v-18m12 18v-12" stroke="#f16464" stroke-width="6"/>')],
+['Produk','Memilih tema dan memastikan harga serta fiturnya benar.','Menyerahkan tema dan fakta',org('#f6e3c5','#c93850',jilbab('#7a2c4c'),'<rect x="176" y="42" width="54" height="98" rx="10" fill="#17121a"/><rect x="181" y="48" width="44" height="86" rx="6" fill="#ffd3d5"/><path d="M203 92c-16-11-11-24 0-15 11-9 16 4 0 15z" fill="#f16464"/><path d="M190 106h26m-20 9h14" stroke="#4b132b" stroke-width="4"/>')],
+['Konten','Membuat gambar, carousel, dan video pendek.','Menyerahkan file siap pakai',org('#e5c7d6','#f16464',pendek,'<path fill="#17121a" d="M160 62h84v62h-84z"/><path fill="#fff" d="M166 68h72v50h-72z"/><path fill="#f16464" d="M193 79l21 14-21 14z"/><path fill="#17121a" d="M194 124h16v16h-16z"/>')],
+['Promosi','Mengajak chat admin, mengatur jadwal, dan menghitung pesanan.','Mengembalikan hasil ke R&D',org('#ffb9bd','#17121a',jilbab('#faf8f7'),'<path fill="#4b132b" d="M172 88l42-26v66l-42-22z"/><path fill="#fff" d="M160 86h14v22h-14z"/><path d="M226 78l18-11m-16 28h22m-24 16l18 11" stroke="#4b132b" stroke-width="6" stroke-linecap="round"/>')]];
+$('team').innerHTML=team.map(r=>`<article class="role">${r[3]}<div><h3>${r[0].replace('&','&amp;')}</h3><p>${r[1]}</p><b>${r[2].replace('&','&amp;')} →</b></div></article>`).join('');
+const weeks=[["Minggu 1: kenalkan jasa", [["video", "Lagu apa yang mau menyambut tamu di undanganmu?", 0, "Ide"], ["carousel", "Cek 4 hal sebelum pesan undangan", 0, "Edukasi"], ["video", "Undangan khitanan dengan nama anakmu", 0, "Jualan"], ["gambar", "Tim film atau tim FYP?", 0, "Obrolan"], ["video", "POV: tamu pertama membuka undanganmu (uji gaya sinematik)", 0, "Ide"], ["carousel", "Data yang perlu disiapkan sebelum pesan", 0, "Edukasi"], ["video", "Kenalan dengan Invitwed", 1, "Jualan"]]], ["Minggu 2: hilangkan keraguan", [["video", "Amplopnya dibuka, namamu muncul (uji gaya amplop)", 0, "Ide"], ["carousel", "Contoh kalimat undangan yang sopan", 0, "Edukasi"], ["video", "Ulang tahun anak, undang lewat HP", 0, "Jualan"], ["gambar", "Undangan cetak atau digital?", 0, "Obrolan"], ["video", "Tiga nuansa adat untuk undanganmu", 0, "Ide"], ["carousel", "Kapan undangan sebaiknya disebar?", 0, "Edukasi"], ["video", "Undangan nikah: jadi dulu, baru bayar", 1, "Jualan"]]], ["Minggu 3: tawaran per acara", [["video", "Kalau kalian jadi karakter animasi (uji gaya 3D)", 0, "Ide"], ["carousel", "Cara kirim undangan lewat WhatsApp", 0, "Edukasi"], ["video", "Paket undangan khitanan dan aqiqah", 0, "Jualan"], ["gambar", "Apa yang pertama kamu cek di undangan?", 0, "Obrolan"], ["video", "Nuansa lagu untuk khitanan dan aqiqah", 0, "Ide"], ["carousel", "Menyampaikan amplop digital dengan sopan", 0, "Edukasi"], ["video", "Paket undangan pernikahan", 1, "Jualan"]]], ["Minggu 4: dorong pemesanan", [["video", "Tanpa foto prewedding, tetap cantik", 0, "Ide"], ["carousel", "Cek nama dan gelar orang tua", 0, "Edukasi"], ["video", "Hasil undangan klien, dengan izin", 0, "Jualan"], ["gambar", "Pilih tema A atau B?", 0, "Obrolan"], ["video", "Ide tema undangan ulang tahun anak", 0, "Ide"], ["carousel", "Jawaban untuk pertanyaan calon pemesan", 0, "Edukasi"], ["video", "Tema baru", 1, "Jualan"]]], ["Penutup bulan", [["carousel", "Semua jenis undangan dalam satu carousel", 0, "Jualan"], ["gambar", "Tanggalmu sudah ada? Chat admin", 1, "Jualan"]]]];
+const days=weeks.flatMap(w=>w[1]);
+const job={video:['Mencari pembuka video yang sesuai dengan topik','Memilih tema dan mengecek fitur yang ditampilkan','Membuat video 10–20 detik','Menulis 4 caption dan menyiapkan paket TikTok'],
+carousel:['Menentukan siapa yang butuh dan apa keraguannya','Memeriksa semua klaim di tiap slide','Membuat carousel 5–8 slide','Menulis 4 caption yang mengajak chat admin'],
+gambar:['Menentukan siapa yang butuh dan apa keraguannya','Memastikan isi sesuai layanan Invitwed','Membuat satu gambar utama','Menulis ajakan pesan dan draf balasan'],
+evaluasi:['Membandingkan hasil dengan temuan riset','Mengusulkan tema dari permintaan calon klien','Memilih gaya visual untuk bulan depan','Merangkum followers, pengunjung, dan chat']};
+let n=0;$('weeks').innerHTML=weeks.map(w=>`<p class="wt">${w[0]}</p><div class="week">${w[1].map(d=>`<button id="hari-${++n}" class="${d[3]}" data-n="${n}" aria-label="Hari ${n}, ${d[3]}, ${d[0]}: ${d[1]}"><b>${n}</b><span>${d[3]}</span></button>`).join('')}</div>`).join('');
+const show=k=>{const d=days[k-1];document.querySelectorAll('#weeks button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n==k));
+$('detail').innerHTML=`<p>Hari ${k}, ${d[3].toLowerCase()} dalam bentuk ${d[0]}</p><h3>${d[1]}</h3><dl>${['R&amp;D','Produk','Konten','Promosi'].map((r,i)=>`<dt>${r}</dt><dd>${i==3&&d[3]!='Jualan'?(d[3]=='Ide'?'Menulis 4 caption yang layak disimpan, ajakan ke WhatsApp cukup satu kalimat':d[3]=='Edukasi'?'Menulis 4 caption yang berguna, ajakan pesan cukup satu kalimat':'Menulis pertanyaan pembuka dan draf balasan'):job[d[0]][i]}</dd>`).join('')}<dt>Kamu</dt><dd>${k==30?'Menyetujui konten dan rencana bulan 2':k<=14?'Menyetujui konten sebelum terbit':'Membaca laporan singkat'}, lalu upload ke TikTok</dd>${d[2]?'<dt>Tambahan</dt><dd>Evaluasi mingguan'+(k==14?' dan hitung ulang target':k==30?', evaluasi bulan 1, dan rencana bulan 2':'')+'</dd>':''}</dl>`};
+$('weeks').addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(+b.dataset.n);if(innerWidth<=860)$('detail').scrollIntoView({block:'nearest'})}});show(1);
+$('targets').innerHTML=[['Pesanan',0,'2','10','0'],['Chat WhatsApp dari medsos',0,'5','30','belum diukur'],['Pengunjung website dari medsos',0,'150','1.000','belum diukur'],['Followers gabungan',0,'100','1.000','0'],['Konten terbit',0,'30','30','0']].map(t=>`<div class="t"><p class="n">${t[0]}</p><div><div class="bar"><i style="width:${t[1]}%"></i></div><small><span>Sekarang <b>${t[4]}</b></span><span>Target dasar <b>${t[2]}</b></span><span>Target besar <b>${t[3]}</b></span></small></div></div>`).join('');
+$('siap').innerHTML=[['Empat agent dan rencana 30 hari','Selesai'],['Perbaiki 24 link Lihat Contoh yang rusak (404)','Mendesak'],['Isi nomor admin di tombol WhatsApp website','Mendesak'],['Akun Instagram, Threads, Facebook, TikTok','Kamu'],['Repo GitHub untuk menyimpan file','Bersama'],['Izin upload dari Meta','Bersama'],['Skill Upload dan tes satu posting','Claude'],['Google Analytics di website','Bersama'],['Jadwal otomatis','Claude, terakhir']].map(s=>`<li><span class="st">${s[1]}</span>${s[0]}</li>`).join('');
+}</script></body></html>
